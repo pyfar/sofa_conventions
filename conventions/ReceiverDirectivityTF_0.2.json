@@ -1,0 +1,603 @@
+{
+    "GLOBAL:Conventions": {
+        "default": "SOFA",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:Version": {
+        "default": "2.1",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:SOFAConventions": {
+        "default": "ReceiverDirectivityTF",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "This conventions stores directivities of acoustic receivers (aka microphones) in the time domain in free field."
+    },
+    "GLOBAL:SOFAConventionsVersion": {
+        "default": "0.2",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:DataType": {
+        "default": "TF",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "We store frequency-dependent data here"
+    },
+    "GLOBAL:RoomType": {
+        "default": "free field",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "The room information can be arbitrary, but the spatial setup assumes free field."
+    },
+    "GLOBAL:Title": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:DateCreated": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:DateModified": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:APIName": {
+        "default": "",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:APIVersion": {
+        "default": "",
+        "flags": "rm",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:AuthorContact": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:Organization": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:License": {
+        "default": "No license provided, ask the author for permission",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:ApplicationName": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:ApplicationVersion": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:Comment": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:History": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:References": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:Origin": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:DatabaseName": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Name of the database. Used for classification of the data"
+    },
+    "GLOBAL:Description": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Narrative description of a measurement including the device under test. For microphones, the measurement method or the standard used, e.g. substitution measurement with a 1/4 inch measurement. microphone and  point source speaker, conducted in anechoic chamber"
+    },
+    "GLOBAL:EmitterDescription": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:ReceiverDescription": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": ""
+    },
+    "GLOBAL:ReceiverManufacturer": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Manufacturer of the device under test"
+    },
+    "GLOBAL:ReceiverModel": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Model of the device under test"
+    },
+    "GLOBAL:ReceiverSerialNumber": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Serial number of the device under test"
+    },
+    "GLOBAL:ReceiverFilterSetting": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Entry whether a filter setting was used on the DUT, e.g. selectable directional characteristic, low-shelf, etc."
+    },
+    "GLOBAL:ReceiverTransducerType": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "The electro-acoustic transducer type e.g., small/large diaphragm condenser, electro-dynamic, etc."
+    },
+    "GLOBAL:ReceiverAcousticalOperatingPrinciple": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "The Acoustical Operating Principle, e.g. Pressure gradient transducer, Pressure transducer"
+    },
+    "GLOBAL:ReceiverSymmetry": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "In which plane is the microphe considered symmetrical, e.g. None, horizontal, vertical, quarter, axial"
+    },
+    "GLOBAL:ReceiverPolarPattern": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "The polar pattern of the microphone (e.g., hyper-cardiod). If individual patterns need to be stored for every receiver, it shall be provided by a custom string 'PolarPatterns' with dimensions RS, ES."
+    },
+    "ReceiverNormalization": {
+        "default": 0,
+        "flags": "m",
+        "dimensions": "I",
+        "type": "double",
+        "comment": "0: No or unknown normalization; 1: Normalized re ListenerView or SourceView (on-axis normalization); 2: Average removed (diffuse-field response). Reference: 1: DIN EN 60268-4, S. Weinzierl et. al. Handbuch der Audiotechnik. 2: Ackermann et.al. Musical instruments as dynamic sound sources"
+    },
+    "ReceiverSensitivityReal": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "III, IRI, IIN, IRN, MII,MRI, MIN, MRN",
+        "type": "double",
+        "comment": "Real part of the sensititvity of the microphone. If one sensitivity is provided it holds for all receivers."
+    },
+    "ReceiverSensitivityImag": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "III, IRI, IIN, IRN, MII,MRI, MIN, MRN",
+        "type": "double",
+        "comment": "Imaginary part of the sensititvity of the microphone. If one sensitivity is provided it holds for all receivers."
+    },
+    "ReceiverSensitivity:Symbol": {
+        "default": "mV/Pa",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If sensitivity is provided, this shall be provided. It shall be mv/Pa, dBV or dBFs/Pa (for digital microphones)"
+    },
+    "ReceiverSensitivity:MeasurementDescription": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Describes the measurement method, e.g., at 500Hz, at 1kHz"
+    },
+    "ReceiverMaxSPL": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "II, RI, IN, RN",
+        "type": "double",
+        "comment": "The maximum possible sound pressure level (SPL), can be given as a single value, single value for each receiver, one spectrum or a spectrum for each receiver"
+    },
+    "ReceiverMaxSPL:Symbol": {
+        "default": "dB re 20 \u00c2\u00b5Pa",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If MaxSPL is provided this shall be provided as well. It shall be dBSPL"
+    },
+    "ReceiverMaxSPL:MeasurementDescription": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Describes the measurement method, e.g., equivalent electrical signal, tube measurement"
+    },
+    "ReceiverEquivalentNoiseLevel": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "II, RI, IN, RN",
+        "type": "double",
+        "comment": "Self-noise is the signal the microphone produces of itself, even when no sound source is present. Can be given as a single value, single value for each receiver, one spectrum or a spectrum for each receiver"
+    },
+    "ReceiverEquivalentNoiseLevel:Symbol": {
+        "default": "dBA",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If EquivalentNoiseLevel is provided this shall be provided as well. It shall be dBSPL or dBA"
+    },
+    "ReceiverEquivalentNoiseLevel:Description": {
+        "default": "",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Describes the measurement method, e.g., CCIR, A-weighted"
+    },
+    "ReceiverMinOperatingFrequency": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "II, IR, IE",
+        "type": "double",
+        "comment": "Minimum Frequency above which the measurement data is valid. E.g. band limitation of the microphone, etc."
+    },
+    "ReceiverMinOperatingFrequency:Units": {
+        "default": "hertz",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If ReceiverMinOperatingFrequency is provided this shall be provided as well. It shall be hertz"
+    },
+    "ReceiverMaxOperatingFrequency": {
+        "default": 96000,
+        "flags": null,
+        "dimensions": "II, IR, IE",
+        "type": "double",
+        "comment": "Minimum Frequency above which the measurement data is valid. E.g. the frequency range of the excitation, band limitation of the microphone, etc."
+    },
+    "ReceiverMaxOperatingFrequency:Units": {
+        "default": "hertz",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If ReceiverMaxOperatingFrequency is provided this shall be provided as well. It shall be hertz"
+    },
+    "EmitterMinOperatingFrequency": {
+        "default": 0,
+        "flags": null,
+        "dimensions": "II, IR, IE",
+        "type": "double",
+        "comment": "Minimum Frequency above which energy is emitted by the source, so the measurement data is valid. E.g. the frequency range of the excitation, band limitation"
+    },
+    "EmitterMinOperatingFrequency:Units": {
+        "default": "hertz",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If EmitterMinOperatingFrequency is provided this shall be provided as well. It shall be hertz"
+    },
+    "EmitterMaxOperatingFrequency": {
+        "default": 96000,
+        "flags": null,
+        "dimensions": "II, IR, IE",
+        "type": "double",
+        "comment": "Minimum Frequency above which the measurement data is valid. E.g. the frequency range of the excitation, band limitation of the microphone, etc."
+    },
+    "EmitterMaxOperatingFrequency:Units": {
+        "default": "hertz",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "If EmitterMaxOperatingFrequency is provided this shall be provided as well. It shall be hertz"
+    },
+    "ListenerPosition": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "Position of the microphone array during the measurements."
+    },
+    "ListenerPosition:Type": {
+        "default": "cartesian",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "ListenerPosition:Units": {
+        "default": "metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "ListenerView": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "Orientation of the microphone array"
+    },
+    "ListenerView:Type": {
+        "default": "spherical",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "ListenerView:Units": {
+        "default": "degree, degree, metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "ListenerUp": {
+        "default": [
+            0,
+            0,
+            1
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "Up vector of the microphone array"
+    },
+    "ReceiverPosition": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "RCI, RCM",
+        "type": "double",
+        "comment": "Positions of the individual capsules during the measurements (relative to the Listener)"
+    },
+    "ReceiverPosition:Type": {
+        "default": "cartesian",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "ReceiverPosition:Units": {
+        "default": "metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "SourcePosition": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "Position of the acoustic source (e.g. a loudspeaker)"
+    },
+    "SourcePosition:Type": {
+        "default": "spherical",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "SourcePosition:Units": {
+        "default": "degree, degree, metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "SourcePosition:Reference": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Narrative description of the spatial reference of the source position, e.g., 'On the front plate between the low- and mid/high-frequency unit' for a loudspeaker. Mandatory in order to provide a reference across different sources."
+    },
+    "SourceView": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "View vector for the orientation."
+    },
+    "SourceView:Type": {
+        "default": "spherical",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "SourceView:Units": {
+        "default": "degree, degree, metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "SourceView:Reference": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Narrative description of the spatial reference of the source view, e.g., 'Viewing direction of the bell' for a trumpet or 'Perpendicular to the front plate' for a loudspeaker. Mandatory in order to provide a reference across different sources."
+    },
+    "SourceUp": {
+        "default": [
+            0,
+            0,
+            1
+        ],
+        "flags": "m",
+        "dimensions": "IC, MC",
+        "type": "double",
+        "comment": "Up vector of the acoustic source (loudspeaker or silentspeaker)"
+    },
+    "SourceUp:Reference": {
+        "default": "",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Narrative description of the spatial reference of the source up, e.g., 'Along the keys, keys up' for a trumpet or 'Perpendicular to the top plate' for a loudspeaker. Mandatory in order to provide a reference across different sources."
+    },
+    "EmitterPosition": {
+        "default": [
+            0,
+            0,
+            0
+        ],
+        "flags": "m",
+        "dimensions": "ECI, ECM",
+        "type": "double",
+        "comment": "Position. In a simple settings, a single emitter is considered that is collocated with the source."
+    },
+    "EmitterPosition:Type": {
+        "default": "spherical",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Type of the coordinate system used."
+    },
+    "EmitterPosition:Units": {
+        "default": "degree, degree, metre",
+        "flags": "m",
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Units of the coordinates."
+    },
+    "EmitterDescriptions": {
+        "default": [
+            ""
+        ],
+        "flags": null,
+        "dimensions": "MS, ES, IS",
+        "type": "string",
+        "comment": "A more detailed description of the Emitters. For example, this may be the strings of a violin or the units of a loudspeaker."
+    },
+    "N": {
+        "default": 0,
+        "flags": "m",
+        "dimensions": "N",
+        "type": "double",
+        "comment": "Frequency values. Only positive frequencies are considered (below aliasing frequency)."
+    },
+    "N:Units": {
+        "default": "hertz",
+        "flags": "m",
+        "dimensions": "I",
+        "type": "attribute",
+        "comment": "Units used for N"
+    },
+    "Data.Real": {
+        "default": 0,
+        "flags": "m",
+        "dimensions": "mrne",
+        "type": "double",
+        "comment": "Real part of the complex spectrum. The default value 0 indicates that all data fields are initialized with zero values."
+    },
+    "Data.Imag": {
+        "default": 0,
+        "flags": "m",
+        "dimensions": "MRNE",
+        "type": "double",
+        "comment": "Imaginary part of the complex spectrum. The default value 0 indicates that all data fields are initialized with zero values."
+    },
+    "Data.NormalizationReal": {
+        "default": 1,
+        "flags": null,
+        "dimensions": "IIII, MINE, MRNE",
+        "type": "double",
+        "comment": "Real part of transfer function or gain-factor used for the normalization."
+    },
+    "Data.NormalizationImag": {
+        "default": 1,
+        "flags": null,
+        "dimensions": "IIII, MINE, MRNE",
+        "type": "double",
+        "comment": "Imaginary part of transfer function or gain-factor used for the normalization."
+    }
+}
