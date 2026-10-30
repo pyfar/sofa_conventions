@@ -203,6 +203,7 @@
     },
     "GLOBAL:SOFAConventions": {
         "value": [
+            "SourceDirectivityIR",
             "SimpleFreeFieldHRTF",
             "FreeFieldHRIR",
             "SourceDirectivityTF",
@@ -219,6 +220,7 @@
             "ReceiverDirectivityTF",
             "GeneralFIR-E",
             "SingleRoomMIMOSRIR",
+            "SourceDirectivityTF",
             "SimpleFreeFieldHRIR",
             "FreeFieldHRTF",
             "AnnotatedEmitterAudio",
