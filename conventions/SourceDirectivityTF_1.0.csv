@@ -27,13 +27,14 @@ GLOBAL:SourceManufacturer		m		attribute	Manufacturer of the device under test.
 GLOBAL:SourceModel		m		attribute	Model of the device under test. 
 GLOBAL:SerialNumber				attribute	Serial number of the device under test.
 GLOBAL:Symmetry				attribute	In which plane is the device under test considered symmetrical, e.g. None, horizontal, vertical, quarter, axial. 
-Normalization	0	m	I	double	0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2. Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information.
+Normalization	0	m	I	double	"0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2. Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information."
 Normalization:Description				attribute	Narrative explanation of the normalization. 
 Normalization:References				attribute	Reference to publications describing the normalization. 
 Normalization:URI				attribute	URIs or DOIs to publications describing the normalization. 
 EmitterSensitivityReal	1		III, IEN, MEN	double	Real part of the sensitivity response of all specified emitters. Recommended for loudspeakers: The sensitivity of loudspeaker typically correspond to the on-axis response at 1m for speaker driven at 2.83V.
 EmitterSensitivityImag	0		III, IEN, MEN	double	Imag part of the sensitivity response of all specified emitters. Recommended for loudspeakers: The sensitivity of loudspeaker typically correspond to the on-axis response at 1m for speaker driven at 2.83V.
-EmitterSensitivityReal:Symbol	Pa/V/m			attribute	Abbreviated unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL.
+EmitterSensitivityReal:Symbol	Pa/V			attribute	Symbol for sensitivity data.
+EmitterSensitivityReal:Units	pascal per volt			attribute	Unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL.
 EmitterSensitivityReal:Description				attribute	Narrative description of sensitivity. Recommended for loudspeakers: Describes the measurement method (i.e., at a distance of 1m and for a current of 2.83 V) and/or normalisation (i.e., measured in far field and referenced back to 1m and 2.83 V).
 EmitterMaxInputVoltage	0		II, IE, NI, NE	double	Recommended for loudspeakers: The maximum input voltage (V_rms), following AES-2 recommandations. It can be given as a single broadband value, or different broadband values for each measurement, as well as frequency dependent values.
 EmitterMaxInputVoltage:Units	volt			attribute	Narrative description of the maximum input voltage. 
@@ -70,8 +71,8 @@ EmitterPosition:Type	cartesian	m		attribute	Type of the coordinate system used.
 EmitterPosition:Units	metre	m		attribute	Units of the coordinates.
 Data.Real	0	m	mrne	double	Real part of the complex spectrum. The default value 0 indicates that all data fields are initialized with zero values.
 Data.Imag	0	m	MRNE	double	Imaginary part of the complex spectrum
-Data.NormalizationReal	1		IIII, IIIE, IINI, IINE, IRII, IRIE, IRNI, IRNE, MIII, MIIE, MINI, MINE, MRII, MRIE, MRNI, MRNE	double	Real part of the transfer function(s) (or gain-factor) used for the normalization of Data.Real. The dimension depends on Normalisation.
-Data.NormalizationImag	1		IIII, IIIE, IINI, IINE, IRII, IRIE, IRNI, IRNE, MIII, MIIE, MINI, MINE, MRII, MRIE, MRNI, MRNE	double	Imag part of the transfer function(s) (or gain-factor) used for the normalization of Data.Imag. The dimension depends on Normalization.
+Data.NormalizationReal	1		IIII, MINE, MRNE	double	Real part of the transfer function(s) (or gain-factor) used for the normalization of Data.Real. The dimension depends on Normalisation.
+Data.NormalizationImag	1		IIII, MINE, MRNE	double	Imag part of the transfer function(s) (or gain-factor) used for the normalization of Data.Imag. The dimension depends on Normalization.
 N	0	m	N	double	Frequency values. Only positive frequencies are considered (below aliasing frequency).
 N:LongName	frequency	m		attribute	Narrative name for N
 N:Units	hertz	m		attribute	Units used for N
