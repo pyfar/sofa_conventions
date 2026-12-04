@@ -226,16 +226,23 @@
     "EmitterSensitivity": {
         "default": 1,
         "flags": null,
-        "dimensions": "III, INI, IIE, MII, INE, MNI, MIE, MNE",
+        "dimensions": "III, IEN, MEN",
         "type": "double",
         "comment": "Sensitivity of all specified emitters. Recommended for loudspeakers: The sensitivity of loudspeaker typically correspond to the on-axis response at 1m for speaker driven at 2.83V."
     },
     "EmitterSensitivity:Symbol": {
-        "default": "Pa/V/m",
+        "default": "Pa/V",
         "flags": null,
         "dimensions": null,
         "type": "attribute",
-        "comment": "Abbreviated unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL."
+        "comment": "Symbol for the sensitivity data."
+    },
+    "EmitterSensitivity:Units": {
+        "default": "pascal per volt",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL."
     },
     "EmitterSensitivity:Description": {
         "default": "",
@@ -517,7 +524,7 @@
     "Data.NormalizationIR": {
         "default": 1,
         "flags": null,
-        "dimensions": "IIII, IIIE, IINI, IINE, IRII, IRIE, IRNI, IRNE, MIII, MIIE, MINI, MINE, MRII, MRIE, MRNI, MRNE",
+        "dimensions": "IIII, MINE, MRNE",
         "type": "double",
         "comment": "Impulse response(s) (or gain-factor) used for the normalization of Data.IR. The dimension depends on Normalization."
     },
