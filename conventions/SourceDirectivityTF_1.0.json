@@ -238,11 +238,18 @@
         "comment": "Imag part of the sensitivity response of all specified emitters. Recommended for loudspeakers: The sensitivity of loudspeaker typically correspond to the on-axis response at 1m for speaker driven at 2.83V."
     },
     "EmitterSensitivityReal:Symbol": {
-        "default": "Pa/V/m",
+        "default": "Pa/V",
         "flags": null,
         "dimensions": null,
         "type": "attribute",
-        "comment": "Abbreviated unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL."
+        "comment": "Symbol for sensitivity data."
+    },
+    "EmitterSensitivityReal:Units": {
+        "default": "pascal per volt",
+        "flags": null,
+        "dimensions": null,
+        "type": "attribute",
+        "comment": "Unit of the sensitivity. Recommended for loudspeakers: If sensitivity is provided, this shall be provided. either in Pa, or in dB SPL."
     },
     "EmitterSensitivityReal:Description": {
         "default": "",
@@ -552,14 +559,14 @@
     "Data.NormalizationReal": {
         "default": 1,
         "flags": null,
-        "dimensions": "IIII, IIIE, IINI, IINE, IRII, IRIE, IRNI, IRNE, MIII, MIIE, MINI, MINE, MRII, MRIE, MRNI, MRNE",
+        "dimensions": "IIII, MINE, MRNE",
         "type": "double",
         "comment": "Real part of the transfer function(s) (or gain-factor) used for the normalization of Data.Real. The dimension depends on Normalisation."
     },
     "Data.NormalizationImag": {
         "default": 1,
         "flags": null,
-        "dimensions": "IIII, IIIE, IINI, IINE, IRII, IRIE, IRNI, IRNE, MIII, MIIE, MINI, MINE, MRII, MRIE, MRNI, MRNE",
+        "dimensions": "IIII, MINE, MRNE",
         "type": "double",
         "comment": "Imag part of the transfer function(s) (or gain-factor) used for the normalization of Data.Imag. The dimension depends on Normalization."
     }
