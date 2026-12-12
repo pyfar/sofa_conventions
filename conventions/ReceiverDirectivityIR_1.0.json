@@ -228,7 +228,7 @@
         "flags": "m",
         "dimensions": "I",
         "type": "double",
-        "comment": "0: No or unknown normalization; 1: Normalized re ListenerView or SourceView (on-axis normalization); 2: Average removed (diffuse-field response). Reference: 1: DIN EN 60268-4, S. Weinzierl et. al. Handbuch der Audiotechnik. 2: Ackermann et.al. Musical instruments as dynamic sound sources"
+        "comment": "0: No or unknown normalization; 1: Normalized re ListenerView or SourceView (on-axis normalization); 2: Average removed (diffuse-field response); 3: Per-direction normalization of multiple on-axis measurements. Reference: 1: DIN EN 60268-4, S. Weinzierl et. al. Handbuch der Audiotechnik. 2: Ackermann et.al. Musical instruments as dynamic sound sources. 3: Sec. 4.1 in Feistel and Ahnert, 2007"
     },
     "ReceiverSensitivity": {
         "default": 0,
@@ -529,14 +529,14 @@
         "comment": "Position. In a simple settings, a single emitter is considered that is collocated with the source."
     },
     "EmitterPosition:Type": {
-        "default": "spherical",
+        "default": "cartesian",
         "flags": "m",
         "dimensions": null,
         "type": "attribute",
         "comment": "Type of the coordinate system used."
     },
     "EmitterPosition:Units": {
-        "default": "degree, degree, metre",
+        "default": "metre",
         "flags": "m",
         "dimensions": null,
         "type": "attribute",
@@ -582,7 +582,7 @@
     "Data.NormalizationIR": {
         "default": 1,
         "flags": null,
-        "dimensions": "IIII, MINE, MRNE",
+        "dimensions": "IIII, IINI, IINE, MINE, MRNE",
         "type": "double",
         "comment": "Provide impulse response or gain-factor used for the normalization."
     }
