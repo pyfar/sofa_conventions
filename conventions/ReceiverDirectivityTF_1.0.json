@@ -28,7 +28,7 @@
         "comment": ""
     },
     "GLOBAL:DataType": {
-        "default": "TF",
+        "default": "TF-E",
         "flags": "rm",
         "dimensions": null,
         "type": "attribute",

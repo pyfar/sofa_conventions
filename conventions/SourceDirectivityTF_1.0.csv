@@ -1,33 +1,33 @@
 Name	Default	Flags	Dimensions	Type	Comment
 GLOBAL:Conventions	SOFA	rm		attribute
-GLOBAL:Version	2.2	rm		attribute
+GLOBAL:Version	2.2	rm		attribute	
 GLOBAL:SOFAConventions	SourceDirectivityTF	rm		attribute	This conventions stores directivities of acoustic sources (e.g., loudspeakers, instruments, singers, talkers) in the frequency domain for single and multiple measurements, and under free field conditions.
-GLOBAL:SOFAConventionsVersion	1.0	rm		attribute
+GLOBAL:SOFAConventionsVersion	1.0	rm		attribute	
 GLOBAL:DataType	TF-E	rm		attribute	We store emitter-dependent frequency response data here.
 GLOBAL:RoomType	free field	m		attribute	The room information can be arbitrary, but the spatial setup assumes free field.
-GLOBAL:Title		m		attribute
-GLOBAL:DateCreated		m		attribute
-GLOBAL:DateModified		m		attribute
-GLOBAL:APIName		rm		attribute
-GLOBAL:APIVersion		rm		attribute
-GLOBAL:AuthorContact		m		attribute
-GLOBAL:Organization		m		attribute
-GLOBAL:License	No license provided, ask the author for permission	m		attribute
-GLOBAL:ApplicationName				attribute
-GLOBAL:ApplicationVersion				attribute
-GLOBAL:Comment				attribute
-GLOBAL:History				attribute
-GLOBAL:References				attribute
-GLOBAL:Origin				attribute
+GLOBAL:Title		m		attribute	
+GLOBAL:DateCreated		m		attribute	
+GLOBAL:DateModified		m		attribute	
+GLOBAL:APIName		rm		attribute	
+GLOBAL:APIVersion		rm		attribute	
+GLOBAL:AuthorContact		m		attribute	
+GLOBAL:Organization		m		attribute	
+GLOBAL:License	No license provided, ask the author for permission	m		attribute	
+GLOBAL:ApplicationName				attribute	
+GLOBAL:ApplicationVersion				attribute	
+GLOBAL:Comment				attribute	
+GLOBAL:History				attribute	
+GLOBAL:References				attribute	
+GLOBAL:Origin				attribute	
 GLOBAL:DatabaseName		m		attribute	Name of the database. Used for classification of the data
 GLOBAL:Description				attribute	Narrative description of a measurement including the device under test (e.g., source). For loudspeakers, the system and driver units, the measurement method or the standard used, e.g. AES56.
-GLOBAL:EmitterDescription				attribute
+GLOBAL:EmitterDescription				attribute	
 GLOBAL:ReceiverDescription				attribute	Microphone model used to make the measurements (add serial number if possible).
 GLOBAL:SourceManufacturer		m		attribute	Manufacturer of the device under test.
 GLOBAL:SourceModel		m		attribute	Model of the device under test.
 GLOBAL:SerialNumber				attribute	Serial number of the device under test.
 GLOBAL:Symmetry				attribute	In which plane is the device under test considered symmetrical, e.g. None, horizontal, vertical, quarter, axial.
-Normalization	0	m	I	double	0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2. Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information.
+Normalization	0	m	I	double	0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2: Diffuse-field normalisation (normalisation by spatial average response). 3: Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information.
 Normalization:Description				attribute	Narrative explanation of the normalization.
 Normalization:References				attribute	Reference to publications describing the normalization.
 Normalization:URI				attribute	URIs or DOIs to publications describing the normalization.
@@ -71,8 +71,8 @@ EmitterPosition:Type	cartesian	m		attribute	Type of the coordinate system used.
 EmitterPosition:Units	metre	m		attribute	Units of the coordinates.
 Data.Real	0	m	mrne	double	Real part of the complex spectrum. The default value 0 indicates that all data fields are initialized with zero values.
 Data.Imag	0	m	MRNE	double	Imaginary part of the complex spectrum
-Data.NormalizationReal	1		IIII, MINE, MRNE	double	Real part of the transfer function(s) (or gain-factor) used for the normalization of Data.Real. The dimension depends on Normalisation.
-Data.NormalizationImag	1		IIII, MINE, MRNE	double	Imag part of the transfer function(s) (or gain-factor) used for the normalization of Data.Imag. The dimension depends on Normalization.
+Data.NormalizationReal	1		IIII, IINI, MINE, IRNI, MRNE	double	Real part of the transfer function(s) (or gain-factor) used for the normalization of Data.Real. The dimension depends on Normalisation.
+Data.NormalizationImag	1		IIII, IINI, MINE, IRNI, MRNE	double	Imag part of the transfer function(s) (or gain-factor) used for the normalization of Data.Imag. The dimension depends on Normalization.
 N	0	m	N	double	Frequency values. Only positive frequencies are considered (below aliasing frequency).
 N:LongName	frequency	m		attribute	Narrative name for N
 N:Units	hertz	m		attribute	Units used for N

@@ -200,7 +200,7 @@
         "flags": "m",
         "dimensions": "I",
         "type": "double",
-        "comment": "0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2. Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information."
+        "comment": "0: No or unknown normalization; 1: Normalized relative to on-axis data (SourceView direction); 2: Diffuse-field normalisation (normalisation by spatial average response). 3: Per-direction normalization (data in each direction is normalized by a specific on-axis data). See standard for further information."
     },
     "Normalization:Description": {
         "default": "",
@@ -524,7 +524,7 @@
     "Data.NormalizationIR": {
         "default": 1,
         "flags": null,
-        "dimensions": "IIII, MINE, MRNE",
+        "dimensions": "IIII, IINI, MINE, IRNI, MRNE",
         "type": "double",
         "comment": "Impulse response(s) (or gain-factor) used for the normalization of Data.IR. The dimension depends on Normalization."
     },
